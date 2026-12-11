@@ -1,0 +1,25 @@
+{
+  "raw_rows": 2000,
+  "raw_columns": 10,
+  "raw_missing_cells": 0,
+  "raw_duplicate_rows": 0,
+  "flag_counts": {
+    "missing_or_nonfinite_numeric": 0,
+    "unknown_corner": 0,
+    "nonpositive_delay": 9,
+    "negative_power": 0,
+    "nonpositive_geometry_or_voltage_or_load": 0,
+    "negative_threshold_voltage": 0,
+    "invalid_fanout": 0,
+    "duplicate_row": 0
+  },
+  "rejected_rows": 9,
+  "clean_rows": 1991,
+  "policy": "Quarantine nonpositive delay as inconsistent with ordinary positive propagation delay; source cause unverified. Retain positive outliers. No score-based removal.",
+  "train_rows": 1592,
+  "test_rows": 399,
+  "seed": 42,
+  "raw_sha256": "eb3c5fd2703bc1e9066184dea80b04aec7acfeaeeb6a5a5d4a523c345c54ea69",
+  "train_sha256": "56c5a7e97a670d329df56cd1ec1334e9933f787182e62bde47efe2e2503f9879",
+  "test_sha256": "de0b21340caa1ae5cb73e6114c72ae9c611dd473a33b0f9fcc31337a9a063449"
+}

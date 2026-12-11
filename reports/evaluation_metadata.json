@@ -1,0 +1,9 @@
+{
+  "model_sha256": "893f85fe6020a30151eaa5769fae94bd294e7c544dad9b2aab1134c70c039fb1",
+  "test_sha256": "de0b21340caa1ae5cb73e6114c72ae9c611dd473a33b0f9fcc31337a9a063449",
+  "report_hashes": {
+    "metrics.csv": "1313c31e3dd48358c87cb3a7dc23b7a0850acb9b5170d352a1c7108e28a37679",
+    "predictions.csv": "333ea74049cf48b6c6e0fca61ac13a4990dc49ee08d594de8677125552764e0c",
+    "feature_importance.csv": "cbfad8e5adfc5643c2f31cee58fb01669adcab844b63278af265fa49580084a6"
+  }
+}

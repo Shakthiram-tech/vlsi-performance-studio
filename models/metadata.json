@@ -1,0 +1,72 @@
+{
+  "model": "scaled_random_forest",
+  "n_estimators": 100,
+  "sklearn_version": "1.8.0",
+  "features": [
+    "Vdd_V",
+    "Temperature_C",
+    "MOS_Width_um",
+    "MOS_Length_um",
+    "Vth_V",
+    "Load_Cap_fF",
+    "Fanout",
+    "Process_Corner"
+  ],
+  "targets": [
+    "Delay_ps",
+    "Power_mW"
+  ],
+  "bounds": {
+    "Vdd_V": {
+      "min": 0.8012873054417116,
+      "max": 1.1997654903082666,
+      "median": 0.9993619943337074
+    },
+    "Temperature_C": {
+      "min": 0.0011634755366141,
+      "max": 99.95577032504386,
+      "median": 49.0360095716705
+    },
+    "MOS_Width_um": {
+      "min": 0.2001474504578356,
+      "max": 4.996881442266561,
+      "median": 2.5695866784838834
+    },
+    "MOS_Length_um": {
+      "min": 0.0501084521083105,
+      "max": 0.4995071148933845,
+      "median": 0.2683675279602191
+    },
+    "Vth_V": {
+      "min": 0.2500105653864594,
+      "max": 0.449723463832877,
+      "median": 0.3493373295372796
+    },
+    "Load_Cap_fF": {
+      "min": 1.0077294843247795,
+      "max": 49.98398705686252,
+      "median": 25.77722638107712
+    },
+    "Fanout": {
+      "min": 1.0,
+      "max": 8.0,
+      "median": 5.0
+    }
+  },
+  "corners": [
+    "FF",
+    "SS",
+    "TT"
+  ],
+  "train_sha256": "56c5a7e97a670d329df56cd1ec1334e9933f787182e62bde47efe2e2503f9879",
+  "test_sha256": "de0b21340caa1ae5cb73e6114c72ae9c611dd473a33b0f9fcc31337a9a063449",
+  "raw_sha256": "eb3c5fd2703bc1e9066184dea80b04aec7acfeaeeb6a5a5d4a523c345c54ea69",
+  "model_sha256": "893f85fe6020a30151eaa5769fae94bd294e7c544dad9b2aab1134c70c039fb1",
+  "model_hashes": {
+    "scaled_random_forest": "893f85fe6020a30151eaa5769fae94bd294e7c544dad9b2aab1134c70c039fb1",
+    "unscaled_random_forest": "e4e81de709a9502bdd61171f1987581ade42be88b2c461ee479459fb3ba35c21",
+    "mean_baseline": "5689d154d86badc19cea6f8c96bea9792fb544bec6211c81874664ce413fa190"
+  },
+  "reference_power_p90": 0.02162570747518805,
+  "reference_delay_p85": 86.51040719165235
+}
